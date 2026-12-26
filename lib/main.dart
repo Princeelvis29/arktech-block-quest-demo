@@ -118,12 +118,15 @@ class _PuzzleScreenState extends State<PuzzleScreen> {
                           final value = game.board[r][c];
                           return Semantics(
                             button: true, label: 'Row ${r+1}, column ${c+1}, ${value == null ? 'empty' : 'filled'}',
-                            child: InkWell(
-                              onTap: () => place(r,c),
-                              child: Ink(decoration: BoxDecoration(
-                                color: value == null ? const Color(0xFF344A5D) : palette[value],
-                                borderRadius: BorderRadius.circular(5),
-                              )),
+                            child: Material(
+                              key: ValueKey('cell-$r-$c'),
+                              color: value == null ? const Color(0xFF344A5D) : palette[value],
+                              borderRadius: BorderRadius.circular(5),
+                              clipBehavior: Clip.antiAlias,
+                              child: InkWell(
+                                onTap: () => place(r,c),
+                                child: const SizedBox.expand(),
+                              ),
                             ),
                           );
                         },
