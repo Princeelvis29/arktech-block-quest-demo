@@ -15,7 +15,7 @@ The interface is a separate portfolio shell. It does not include the commercial 
 
 ## Run with Flutter
 
-Install a current stable Flutter SDK with Dart 3.5 or newer.
+Use Flutter 3.47.8 with Dart 3.13.7, matching the validated CI environment.
 
 ```bash
 flutter pub get
@@ -36,7 +36,7 @@ The original pure-Dart engine was extracted from the audited private repository 
 
 - Confirm that ARKTECH SOLUTIONS owns the extracted code and has authority to publish it.
 - Run analysis, the full test suite and the web build on a Flutter-enabled computer or GitHub Actions.
-- Review the browser interaction manually. This workspace did not contain Flutter, so execution has not yet been verified here.
+- Verified on Windows with Flutter 3.47.8 and Dart 3.13.7. Static analysis, 12 automated tests and the web release build passed. Manual gameplay confirmed piece placement, scoring and line clearing. GitHub Actions validation passed.
 - Choose an appropriate license only after reviewing ownership and dependency terms.
 
 No license grant is implied by this source-only package.
